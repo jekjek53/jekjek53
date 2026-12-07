@@ -1,30 +1,33 @@
 <div align="center">
-  <img src="assets/profile.png" alt="Yuriy" width="560" style="border-radius: 16px;">
-  <h1>Yuriy — Indie Developer</h1>
-  <p><b>Desktop AI tools for Windows · local-first · Python</b></p>
-  <p>Делаю локальные AI-инструменты, которые решают реальные задачи — данные остаются на вашей машине.</p>
+  <h1>Евгений Чернявский</h1>
+  <p><b>Независимый разработчик · настольные ИИ-инструменты для Windows · Python, локальный подход</b></p>
+  <p>Делаю локальные ИИ-инструменты, которые решают реальные задачи, — данные остаются на вашем компьютере.</p>
 </div>
 
 ---
 
-### About
+### О себе
 
-Independent developer building desktop applications end to end: from audio capture and speech recognition up to the LLM layer and the interface. I care about three things — **the app works on a real machine**, **your data stays local**, and **the UX survives contact with non-technical users**.
+Разрабатываю настольные приложения от начала до конца: от захвата звука и распознавания речи
+до уровня LLM и интерфейса. Для меня важны три вещи: **приложение должно работать на реальном компьютере**,
+**данные пользователя должны оставаться локально**, а пользовательский интерфейс должен быть понятен
+нетехническому пользователю.
 
-Background in mobile (Kotlin/Java) and backend/desktop Python. Comfortable owning the whole pipeline: WASAPI, VAD, hybrid STT (cloud + local fallback), LLM prompting, FastAPI, web frontends, Windows internals.
+Опыт в мобильной разработке (Kotlin/Java) и backend/desktop Python. Полный цикл: WASAPI, VAD,
+гибридное распознавание речи (облако + локальный резерв), промптинг LLM, FastAPI, веб-фронтенды,
+внутренности Windows.
 
-### Now building
+### Основной проект
 
-| Project | What it is |
+| Проект | Что это |
 |---|---|
-| **Souffleur Studio** | Desktop interview copilot & trainer for Windows: live LLM answer theses in a screen-capture-proof overlay and on your phone, plus a mock-interview mode with voice answers, STAR analysis and interviewer personas. Python, FastAPI, WASAPI, Whisper/LLM. *Private for now — core coming to GitHub.* |
-| **Yuri (Юрий)** | Local Windows assistant: DOCX drafting from your templates and a chat secretary that works offline-first. |
+| **[PrepSay](https://prepsay.ru)** | Подготовка к собеседованиям на русском языке: резюме под конкретную вакансию строго из фактов кандидата, голосовой тренажёр с разбором каждого ответа (ситуация — задача — действия — результат) и итоговое досье. Python, FastAPI, WASAPI, облачные LLM/STT + локальный резерв. Сайт: [prepsay.ru](https://prepsay.ru), Telegram-бот: [@prepsay_bot](https://t.me/prepsay_bot). |
 
-### Open source
+### Открытый код
 
-- **[CallRecorder manual — A51](https://github.com/jekjek53/callrecorder-manual-a51)** — manual call recording for Samsung A51 / Android 13 without root: overlay button, auto-stop on IDLE, M4A/AAC 16 kHz tuned for cloud-LLM transcription. Kotlin, Foreground Service, no-frills engineering notes.
+- **[CallRecorder manual — A51](https://github.com/jekjek53/callrecorder-manual-a51)** — ручная запись звонков для Samsung A51 / Android 13 без рута: оверлей-кнопка, авто-стоп по IDLE, M4A/AAC 16 кГц под облачную расшифровку. Kotlin, Foreground Service, инженерные заметки без воды.
 
-### Stack
+### Стек
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -33,14 +36,13 @@ Background in mobile (Kotlin/Java) and backend/desktop Python. Comfortable ownin
 ![Windows](https://img.shields.io/badge/Windows-WASAPI%20%2B%20Win32-0078D6?logo=windows&logoColor=white)
 ![LLM/STT](https://img.shields.io/badge/LLM%20%2B%20STT-local--first-111827)
 
-### Principles
+### Принципы
 
-- **Local-first** — speech, transcripts and documents live on your disk, not in someone's cloud.
-- **BYOK** — bring your own API key; no subscriptions, no telemetry.
-- **Honest stealth** — when an app promises not to appear in a screen share, it verifies that it doesn't (WDA_EXCLUDEFROMCAPTURE with ACK).
+- **Локальный подход** — речь, расшифровки и документы живут на диске пользователя, а не в чужом облаке.
+- **Честная невидимость** — если приложение обещает не попадать в демонстрацию экрана, оно это проверяет (WDA_EXCLUDEFROMCAPTURE с подтверждением).
 
 ---
 
 <div align="center">
-  <sub>Open for freelance projects and collaboration — the best way to reach me is through my GitHub profile contacts.</sub>
+  <sub>Открыт к фриланс-проектам и сотрудничеству — контакты в профиле.</sub>
 </div>
